@@ -1,0 +1,65 @@
+#parent {
+  height: 400px;
+
+  width: 800px;
+
+  border: 30px solid white;
+
+  background-color: transparent;
+
+  margin-top: 250px;
+}
+
+#contactbox {
+  font-weight: bolder;
+
+  text-decoration: underline;
+
+  color: white;
+}
+
+.contact {
+  height: 30px;
+
+  font-size: 28px;
+}
+
+#name {
+  font-size: 40px;
+
+  line-height: 60px;
+
+  text-align: center;
+
+  color: white;
+}
+
+#mobno {
+  font-size: 40px;
+
+  line-height: 90px;
+
+  color: white;
+}
+
+#Feedback {
+  font-size: 40px;
+
+  color: white;
+}
+
+#submitbutton {
+  font-size: 20px;
+}
+
+body {
+  background-image: url(moon_tree.jpeg);
+
+  background-position: cover;
+
+  background-repeat: no-repeat;
+
+  background-size: cover;
+
+  background-attachment: fixed;
+}

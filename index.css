@@ -1,0 +1,280 @@
+* {
+  margin: 0;
+
+  padding: 0;
+}
+
+/* yha se navbar chaloo hain. */
+
+#parent {
+  background-color: black;
+
+  height: 55px;
+}
+
+#child1 {
+  color: white;
+
+  text-decoration: none;
+
+  font-size: 28px;
+
+  padding-right: 300px;
+}
+
+#child2 {
+  color: white;
+
+  text-decoration: none;
+
+  font-size: 28px;
+
+  padding-right: 300px;
+}
+
+#child3 {
+  color: white;
+
+  text-decoration: none;
+
+  font-size: 28px;
+
+  padding-right: 280px;
+}
+
+#child4 {
+  color: white;
+
+  text-decoration: none;
+
+  font-size: 28px;
+
+  padding-right: 360px;
+}
+
+#searchbox {
+  height: 50px;
+}
+
+#searchbutton {
+  background-color: wheat;
+  height: 50px;
+}
+
+/*  ye footer ko niche lane ke liye hain */
+
+#contentbox {
+  height: 753px;
+}
+
+/* yha se hum kapdo mein photo dalana suru karenge. */
+
+#photo1 {
+  height: 200px;
+
+  width: 280px;
+
+  border: 5px solid whitesmoke;
+
+  background-image: url(photo3.jpeg);
+
+  display: inline-block;
+
+  margin-right: 230px;
+
+  margin-top: 20px;
+}
+
+#photo2 {
+  height: 200px;
+
+  width: 280px;
+
+  border: 5px solid whitesmoke;
+
+  background-image: url(photo4.jpeg);
+
+  display: inline-block;
+
+  margin-top: 30px;
+
+  margin-right: 230px;
+}
+
+#photo3 {
+  height: 200px;
+
+  width: 280px;
+
+  border: 5px solid whitesmoke;
+
+  background-image: url(photo6.jpeg);
+
+  display: inline-block;
+
+  margin-top: 30px;
+
+  margin-right: 280px;
+}
+
+#photo4 {
+  height: 200px;
+
+  width: 280px;
+
+  border: 3px solid whitesmoke;
+
+  background-image: url(photo7.jpeg);
+
+  display: inline-block;
+
+  margin-top: 30px;
+}
+
+#photo5 {
+  height: 200px;
+
+  width: 280px;
+
+  border: 5px solid whitesmoke;
+
+  background-image: url(photo8.jpeg);
+
+  display: inline-block;
+
+  margin-top: 60px;
+
+  margin-right: 230px;
+}
+
+#photo6 {
+  height: 200px;
+
+  width: 280px;
+
+  border: 5px solid whitesmoke;
+
+  background-image: url(photo9.jpeg);
+
+  display: inline-block;
+
+  margin-top: 60px;
+
+  margin-right: 230px;
+}
+
+#photo7 {
+  height: 200px;
+
+  width: 280px;
+
+  border: 5px solid whitesmoke;
+
+  background-image: url(photo10.jpeg);
+
+  display: inline-block;
+
+  margin-top: 60px;
+
+  margin-right: 280px;
+}
+
+#photo8 {
+  height: 200px;
+
+  width: 280px;
+
+  border: 3px solid whitesmoke;
+
+  background-image: url(photo11.jpeg);
+
+  display: inline-block;
+
+  margin-top: 30px;
+}
+
+#photo9 {
+  height: 160px;
+
+  width: 280px;
+
+  border: 3px solid whitesmoke;
+
+  background-image: url(photo12.jpeg);
+
+  display: inline-block;
+
+  margin-top: 10px;
+
+  margin-right: 230px;
+}
+
+#photo10 {
+  height: 160px;
+
+  width: 280px;
+
+  border: 3px solid whitesmoke;
+
+  background-image: url(photo1.jpeg);
+
+  background-position: cover;
+
+  display: inline-block;
+
+  margin-top: 60px;
+
+  margin-right: 230px;
+}
+
+#photo11 {
+  height: 160px;
+
+  width: 280px;
+
+  border: 3px solid whitesmoke;
+
+  background-image: url(photo3.jpeg);
+
+  background-position: cover;
+
+  display: inline-block;
+
+  margin-top: 60px;
+
+  margin-right: 290px;
+}
+
+#photo12 {
+  height: 160px;
+
+  width: 280px;
+
+  border: 3px solid whitesmoke;
+
+  background-image: url(photo3.jpeg);
+
+  background-position: cover;
+
+  display: inline-block;
+
+  margin-top: 60px;
+}
+
+/* yha hum background color ko change kkarenge */
+
+body {
+  background-color: #78cde2;
+}
+
+/* footer yha se hain. */
+
+footer {
+  background-color: black;
+
+  color: white;
+
+  text-align: center;
+
+  line-height: 37px;
+}

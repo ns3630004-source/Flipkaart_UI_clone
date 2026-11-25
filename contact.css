@@ -63,3 +63,20 @@ body {
 
   background-attachment: fixed;
 }
+
+@media(min-width:300px) and (max-width:400px){
+
+  body{
+
+    background-image: url(simple.jpeg);
+    
+  background-position: cover;
+
+  background-repeat: no-repeat;
+
+  background-size: cover;
+
+  background-attachment: fixed;
+
+  }
+}

@@ -278,3 +278,39 @@ footer {
 
   line-height: 37px;
 }
+
+
+/* cloth brand aur price ke liye */
+
+
+/* Cloth brand aur price ke liye */
+
+.cloth {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+}
+
+.cloth::after {
+  content: attr(data-info);
+
+  position: absolute;
+  bottom: 0;
+  left: 0;
+
+  width: 100%;
+  box-sizing: border-box;
+
+  background-color: rgba(255, 255, 255, 0.9);
+
+  color: black;
+
+  text-align: center;
+
+  padding: 8px;
+
+  font-size: 18px;
+  font-weight: bold;
+
+  white-space: pre-line;
+}
